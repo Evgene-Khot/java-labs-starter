@@ -27,4 +27,3 @@ public final class Book {
         return isbn.hashCode();
     }
 }
-
